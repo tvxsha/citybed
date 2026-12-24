@@ -1,0 +1,4 @@
+faster-whisper
+python-multipart
+gymnasium
+stable-baselines3
