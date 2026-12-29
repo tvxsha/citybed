@@ -1,0 +1,78 @@
+/* Shared look for every screen. Use these classes: card, primary, danger, badge, error */
+:root {
+  --bg: #f3f6f7;
+  --card: #ffffff;
+  --text: #14262e;
+  --muted: #566a73;
+  --line: #d5dfe2;
+  --main: #0b6272;
+  --good: #1a7544;
+  --bad: #b3261e;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+h1 { margin: 0 0 16px; font-size: 1.6rem; }
+h2 { margin: 0 0 12px; font-size: 1.15rem; }
+
+/* Top bar */
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  padding: 10px 24px;
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+}
+.topbar nav { display: flex; flex-wrap: wrap; flex: 1; gap: 4px; }
+.topbar a { padding: 6px 10px; border-radius: 6px; color: var(--muted); text-decoration: none; }
+.topbar a:hover { background: var(--bg); }
+.topbar a.active { background: var(--main); color: white; }
+.topbar .brand { padding-left: 0; color: var(--main); font-size: 1.2rem; font-weight: 700; }
+.topbar .brand:hover { background: none; }
+.status { color: var(--muted); font-size: 0.85rem; }
+.status::before { content: '●'; margin-right: 5px; }
+.status.online::before { color: var(--good); }
+.status.offline::before { color: var(--bad); }
+
+main { max-width: 1200px; margin: 0 auto; padding: 24px; }
+
+/* Building blocks for pages */
+.card { margin-bottom: 16px; padding: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
+.badge { padding: 2px 8px; border-radius: 6px; background: var(--bg); font-size: 0.85rem; }
+.error { color: var(--bad); }
+
+label { display: block; margin-bottom: 12px; font-weight: 600; }
+input, select, textarea {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+  padding: 8px 10px;
+  border: 1px solid #81939b;
+  border-radius: 6px;
+  background: white;
+  color: inherit;
+  font: inherit;
+  font-weight: 400;
+}
+
+button {
+  padding: 8px 14px;
+  border: 1px solid #81939b;
+  border-radius: 6px;
+  background: var(--card);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+button.primary { border-color: var(--main); background: var(--main); color: white; }
+button.danger { border-color: var(--bad); background: var(--bad); color: white; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+:focus-visible { outline: 3px solid #4aa3b5; outline-offset: 2px; }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; }
