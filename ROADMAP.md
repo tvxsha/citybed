@@ -20,6 +20,7 @@ Team: Tvisha, Vedant, Yaswitha
 - Keep branches short: one task, one PR, then merge.
 - TV-1 and TV-2 create an empty file for every router and page. Don't create yours before they are merged. After that, the owner takes over.
 - Only Tvisha edits shared setup files: `main.py`, `db.py`, `models.py`, `App.jsx`, `index.css`, `api.js` and `docs/contract.md`.
+- Exception: Vedant edits `db.py` for VE-12.
 - Need a new package? Add it yourself: `npm install <name>` inside `frontend/`, or a new line in `requirements.txt`. Commit it with your task and post the name in the group chat. After pulling, everyone runs `npm install` and `pip install -r requirements.txt` again.
 - Never commit `.env` or share the database password on GitHub. `.env.example` has only a fake example.
 
