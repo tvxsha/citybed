@@ -36,7 +36,10 @@ Everyone codes against this file. Change it only after all 3 people agree in the
   "notes": "chest pain, sweating",
   "status": "logged",
   "hospital_id": null,
-  "ambulance_id": null
+  "ambulance_id": null,
+  "created_at": "2026-12-24T07:30:00Z",
+  "accepted_at": null,
+  "arrived_at": null
 }
 ```
 
@@ -55,7 +58,7 @@ Everyone codes against this file. Change it only after all 3 people agree in the
 **Other tables**
 - Ambulance: id, lat, lng, status (idle / busy)
 - Hold: id, emergency_id, hospital_id, resource, expires_at, status (active / used / released / expired)
-- Alert: id, emergency_id, hospital_id, eta_min, status (pending / accepted / rejected), reject_reason
+- Alert: id, emergency_id, hospital_id, eta_min, status (pending / accepted / rejected), reject_reason, created_at, replied_at
 - Transfer: id, from_hospital_id, to_hospital_id, capability, resource, status (requested / accepted / rejected / completed)
 - Override: id, emergency_id, suggested_hospital_id, chosen_hospital_id, reason
 
@@ -78,6 +81,7 @@ predict_p_bed(hospital_id, resource, at_time, minutes_ahead) -> float          #
 rank_hospitals(emergency, hospitals, top_n=3) -> list[dict]
 read_notes(text) -> dict      # capability, severity, confidence
 transcribe(audio_path) -> dict   # text, language
+on_alert_reply(alert_id) -> None   # Vedant: updates the case, reroutes if rejected
 ```
 
 ## API
