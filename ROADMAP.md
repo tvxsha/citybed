@@ -3,7 +3,7 @@
 **CityBed: live hospital capacity and ambulance dispatch** · BACSE204 Software Engineering
 Team: Tvisha, Vedant, Yaswitha
 
-**Stack:** FastAPI + SQLite · React (Vite) + Leaflet maps · scikit-learn · SimPy
+**Stack:** FastAPI + SQLite (daily work) / Supabase PostgreSQL (demo) · React (Vite) + Leaflet maps · scikit-learn · SimPy
 
 ## Rules
 - When a task is done, put an x in its box: `- [ ]` → `- [x]`. Tick only your own section.
@@ -19,7 +19,10 @@ Team: Tvisha, Vedant, Yaswitha
 - Run `git pull` on `main` before starting each new branch.
 - Keep branches short: one task, one PR, then merge.
 - TV-1 and TV-2 create an empty file for every router and page. Don't create yours before they are merged. After that, the owner takes over.
-- Only Tvisha edits shared setup files: `main.py`, `db.py`, `models.py`, `App.jsx`, `package.json`, `package-lock.json`, `requirements*.txt` and `docs/contract.md`. Ask her when you need a new package.
+- Only Tvisha edits shared setup files: `main.py`, `db.py`, `models.py`, `App.jsx`, `index.css`, `api.js` and `docs/contract.md`.
+- Exception: Vedant edits `db.py` for VE-12.
+- Need a new package? Add it yourself: `npm install <name>` inside `frontend/`, or a new line in `requirements.txt`. Commit it with your task and post the name in the group chat. After pulling, everyone runs `npm install` and `pip install -r requirements.txt` again.
+- Never commit `.env` or share the database password on GitHub. `.env.example` has only a fake example.
 
 ## Milestones
 | Milestone | Finished when |
@@ -35,7 +38,7 @@ Team: Tvisha, Vedant, Yaswitha
 | Member | Area | Build | Experiments | Shared | Total |
 |---|---|---|---|---|---|
 | Tvisha | App setup, dispatcher, ambulance, bed forecast, notes, speech | 62h | 9h | 14h | **85h** |
-| Vedant | Dispatch, bed holds, simulator, pre-positioning, RL | 62h | 9h | 14h | **85h** |
+| Vedant | Dispatch, bed holds, simulator, pre-positioning, RL, Supabase | 65h | 9h | 14h | **88h** |
 | Yaswitha | City data, trust score, hospital, ER, transfers, dashboard | 62h | 9h | 14h | **85h** |
 
 ## Everyone (14h each)
@@ -52,7 +55,7 @@ Tick these in the group chat, not here, so we don't all edit the same lines. Tvi
 
 ### Now
 - [x] **TV-1** · FastAPI app, database tables from the contract, and an empty router for every area · `backend/app/main.py`, `db.py`, `models.py`, `routers/` · 6h
-- [ ] **TV-2** · React app with a route and an empty page for every screen · `frontend/` · 4h
+- [x] **TV-2** · React app with a route and an empty page for every screen · `frontend/` · 4h
 - [ ] **TV-3** · Notes reader: suggests emergency type and severity, compared with a keyword baseline. Start with about 30 sample notes · `ml/notes/model.py`, `ml/notes/data/sample.csv`, `tests/test_notes.py` · 6h
 - [ ] **TV-4** · Generate dummy bed history by hour and weekday · `ml/forecast/dummy_data.py` · 3h
 - [ ] **TV-5** · Bed forecast for 15–60 minutes ahead, compared with "the last reported number stays the same" · `ml/forecast/train.py`, `ml/forecast/predict.py`, `tests/test_forecast.py` · 7h
@@ -83,6 +86,7 @@ Tick these in the group chat, not here, so we don't all edit the same lines. Tvi
 - [ ] **VE-4** · Emergency API that only allows the status changes in the contract · `backend/app/routers/emergencies.py`, `backend/app/services/case_state.py`, `tests/test_emergencies.py` · *(needs TV-1)* · 6h
 - [ ] **VE-5** · Run 3 policies on the same emergencies and save the results: CityBed, nearest hospital, nearest capable hospital showing a free bed · `sim/policies.py`, `sim/run.py` · *(needs VE-1, VE-3)* · 5h
 - [ ] **VE-6** · Dispatch API: recommend, confirm, override, hold bed, alert ER, reroute on rejection · `backend/app/routers/dispatch.py`, `backend/app/services/reroute.py`, `tests/test_dispatch.py` · *(needs TV-1, VE-1, VE-2, VE-4, YA-3)* · 7h
+- [ ] **VE-12** · Supabase setup: use PostgreSQL when `DATABASE_URL` is set in `.env`, otherwise SQLite. Run the SQLite-only foreign key setting only on SQLite. Test the bed holds on Supabase, and write setup steps for the team · `backend/app/db.py`, `requirements.txt`, `.env.example`, `docs/supabase.md`, `tests/test_db.py` · *(needs TV-1, VE-2)* · 3h
 
 ### Later
 - [ ] **VE-7** · Use the real trust score and bed forecast in the ranking · `backend/app/services/ranking.py` · *(needs YA-4, TV-9)* · 2h
@@ -134,6 +138,7 @@ Tick these in the group chat, not here, so we don't all edit the same lines. Tvi
 | Bed forecast | TV-9 | VE-7 |
 | Pre-positioning API | VE-8 | YA-11 |
 | Speech input | TV-11 | YA-12 |
+| Supabase setup | VE-12 | ALL-3 (core gate) |
 
 ## Report split (ALL-5)
 | Member | Sections |

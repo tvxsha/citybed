@@ -78,6 +78,15 @@ Open http://127.0.0.1:8000/docs to see and try the API.
 
 If `models.py` changes, stop the server, delete `citybed.db` and start again.
 
+## Run the frontend
+Keep the backend running and open a second terminal:
+```bash
+cd frontend
+npm install
+npm run dev
+```
+Open http://localhost:5173.
+
 ## Planned folder structure
 ```text
 backend/    API, database and dispatch logic
