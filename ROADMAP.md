@@ -19,8 +19,8 @@ Team: Tvisha, Vedant, Yaswitha
 - Run `git pull` on `main` before starting each new branch.
 - Keep branches short: one task, one PR, then merge.
 - TV-1 and TV-2 create an empty file for every router and page. Don't create yours before they are merged. After that, the owner takes over.
-- Only Tvisha edits shared setup files: `main.py`, `db.py`, `models.py`, `App.jsx`, `package.json`, `package-lock.json`, `requirements*.txt` and `docs/contract.md`. Ask her when you need a new package.
-- Exception: Vedant edits `db.py` and `requirements.txt` for VE-12. Nobody else changes them while that PR is open.
+- Only Tvisha edits shared setup files: `main.py`, `db.py`, `models.py`, `App.jsx`, `index.css`, `api.js` and `docs/contract.md`.
+- Need a new package? Add it yourself: `npm install <name>` inside `frontend/`, or a new line in `requirements.txt`. Commit it with your task and post the name in the group chat. After pulling, everyone runs `npm install` and `pip install -r requirements.txt` again.
 - Never commit `.env` or share the database password on GitHub. `.env.example` has only a fake example.
 
 ## Milestones
