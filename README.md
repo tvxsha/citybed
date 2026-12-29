@@ -70,6 +70,13 @@ Speech and RL need extra packages:
 ```powershell
 pip install -r requirements-extra.txt
 ```
+## Run the backend
+```powershell
+uvicorn backend.app.main:app --reload
+```
+Open http://127.0.0.1:8000/docs to see and try the API.
+
+If `models.py` changes, stop the server, delete `citybed.db` and start again.
 
 ## Planned folder structure
 ```text
