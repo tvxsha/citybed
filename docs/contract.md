@@ -77,7 +77,7 @@ Everyone codes against this file. Change it only after all 3 people agree in the
 ```python
 eta_minutes(from_lat, from_lng, to_lat, to_lng) -> float
 trust_score(minutes_since_update, recent_rejections, recent_alerts) -> float   # 0 to 1
-predict_p_bed(hospital_id, resource, at_time, minutes_ahead) -> float          # 0 to 1
+predict_p_bed(resource, reported_free, minutes_since_report, at_time, minutes_ahead) -> float   # 0 to 1
 rank_hospitals(emergency, hospitals, top_n=3) -> list[dict]
 read_notes(text) -> dict      # capability, severity, confidence
 transcribe(audio_path) -> dict   # text, language
