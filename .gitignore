@@ -222,3 +222,4 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 citybed.db
+ml/forecast/data/bed_history.csv
