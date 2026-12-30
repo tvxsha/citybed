@@ -80,7 +80,7 @@ Tick these in the group chat, not here, so we don't all edit the same lines. Tvi
 ### Now
 - [x] **VE-1** · Hospital ranking with a capability filter, score and plain-language reasons. Use dummy ETA, trust and bed chances · `backend/app/services/ranking.py`, `tests/test_ranking.py` · 7h
 - [x] **VE-2** · Bed holds that expire; test that two ambulances can't take the same last bed · `backend/app/services/holds.py`, `tests/test_holds.py` · 5h
-- [ ] **VE-3** · Simulator: city, hospitals, random emergencies and stale hospital data. Use made-up hospitals until YA-1 is ready · `sim/engine.py`, `tests/test_sim.py` · 8h
+- [x] **VE-3** · Simulator: city, hospitals, random emergencies and stale hospital data. Use made-up hospitals until YA-1 is ready · `sim/engine.py`, `tests/test_sim.py` · 8h
 
 ### Next
 - [ ] **VE-4** · Emergency API that only allows the status changes in the contract · `backend/app/routers/emergencies.py`, `backend/app/services/case_state.py`, `tests/test_emergencies.py` · *(needs TV-1)* · 6h
