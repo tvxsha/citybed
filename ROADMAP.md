@@ -83,7 +83,7 @@ Tick these in the group chat, not here, so we don't all edit the same lines. Tvi
 - [x] **VE-3** · Simulator: city, hospitals, random emergencies and stale hospital data. Use made-up hospitals until YA-1 is ready · `sim/engine.py`, `tests/test_sim.py` · 8h
 
 ### Next
-- [ ] **VE-4** · Emergency API that only allows the status changes in the contract · `backend/app/routers/emergencies.py`, `backend/app/services/case_state.py`, `tests/test_emergencies.py` · *(needs TV-1)* · 6h
+- [x] **VE-4** · Emergency API that only allows the status changes in the contract · `backend/app/routers/emergencies.py`, `backend/app/services/case_state.py`, `tests/test_emergencies.py` · *(needs TV-1)* · 6h
 - [ ] **VE-5** · Run 3 policies on the same emergencies and save the results: CityBed, nearest hospital, nearest capable hospital showing a free bed · `sim/policies.py`, `sim/run.py` · *(needs VE-1, VE-3)* · 5h
 - [ ] **VE-6** · Dispatch API: recommend, confirm, override, hold bed, alert ER, reroute on rejection · `backend/app/routers/dispatch.py`, `backend/app/services/reroute.py`, `tests/test_dispatch.py` · *(needs TV-1, VE-1, VE-2, VE-4, YA-3)* · 7h
 - [ ] **VE-12** · Supabase setup: use PostgreSQL when `DATABASE_URL` is set in `.env`, otherwise SQLite. Run the SQLite-only foreign key setting only on SQLite. Test the bed holds on Supabase, and write setup steps for the team · `backend/app/db.py`, `requirements.txt`, `.env.example`, `docs/supabase.md`, `tests/test_db.py` · *(needs TV-1, VE-2)* · 3h
