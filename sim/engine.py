@@ -2,7 +2,9 @@
 
 A "policy" picks the hospital:  policy(emergency, hospitals, now) -> hospital_id
 It only sees what hospitals last reported. Whether a bed is really free is only
-found out on arrival; if not, the patient is transferred and the policy is asked again.
+found out on arrival; if the hospital can't treat the case or has no bed, the patient
+is transferred and the policy is asked again, with emergency["transfers"] set.
+With er_check=True the ER is asked before driving, and a full hospital says no.
 
 The same seed gives the same city, emergencies and background patients, so
 policies can be compared fairly. Bed counts, stays and busy hours come from
@@ -122,7 +124,7 @@ class Result:
     history: pd.DataFrame  # same columns as the forecast's bed_history.csv
 
 
-def simulate(policy, config: Config = Config(), *, eta=dummy_eta) -> Result:
+def simulate(policy, config: Config = Config(), *, eta=dummy_eta, er_check=False) -> Result:
     hospitals, parked = make_city(config)
     calls = make_emergencies(config)
     by_id = {h["id"]: h for h in hospitals}
@@ -201,27 +203,44 @@ def simulate(policy, config: Config = Config(), *, eta=dummy_eta) -> Result:
             idle.remove(start)
 
             emergency = {k: call[k] for k in ("id", "lat", "lng", "capability", "severity", "resource")}
-            chosen = policy(dict(emergency), views(set()), clock(env.now))
+            emergency["transfers"] = 0
+            tried, rejected = set(), 0
+
+            def ask():
+                others = views(tried)
+                if not any(call["capability"] in h["capabilities"] for h in others):
+                    return None
+                return policy(dict(emergency), others, clock(env.now))
+
+            chosen = ask()
+            while er_check and chosen is not None and free_now(chosen, call["resource"]) == 0:
+                report(chosen)  # the ER says no, so its numbers are now up to date
+                tried.add(chosen)
+                rejected += 1
+                chosen = ask()
+            if chosen is None and rejected:  # everyone said no: ask again without the check
+                tried.clear()
+                chosen = ask()
             yield env.timeout(eta(*start, *here))  # drive to the patient
 
-            tried, first, treated_at = set(), chosen, None
+            first, treated_at, transfers = chosen, None, 0
             while chosen is not None:
-                if chosen in tried or call["capability"] not in by_id[chosen]["capabilities"]:
-                    raise ValueError(f"Policy picked {chosen}, which can't take this case")
+                if chosen in tried or chosen not in by_id:
+                    raise ValueError(f"Policy picked {chosen}, which it wasn't offered")
                 tried.add(chosen)
                 there = (by_id[chosen]["lat"], by_id[chosen]["lng"])
                 yield env.timeout(eta(*here, *there))
                 here = there
-                if free_now(chosen, call["resource"]) > 0:
+                capable = call["capability"] in by_id[chosen]["capabilities"]
+                if capable and free_now(chosen, call["resource"]) > 0:
                     leaving[chosen, call["resource"]].append(env.now + config.occupy_min)
                     treated_at = env.now
                     break
                 report(chosen)  # having turned someone away, the hospital updates
                 yield env.timeout(config.transfer_penalty)
-                emergency.update(lat=here[0], lng=here[1])
-                others = views(tried)
-                capable = [h for h in others if call["capability"] in h["capabilities"]]
-                chosen = policy(dict(emergency), others, clock(env.now)) if capable else None
+                transfers += 1
+                emergency.update(lat=here[0], lng=here[1], transfers=transfers)
+                chosen = ask()
 
             yield env.timeout(config.handover_min)
             idle.append(here)
@@ -233,7 +252,8 @@ def simulate(policy, config: Config = Config(), *, eta=dummy_eta) -> Result:
                 "resource": call["resource"],
                 "first_hospital": first,
                 "hospital_id": chosen if treated_at is not None else None,
-                "transfers": max(len(tried) - 1, 0),
+                "transfers": transfers,
+                "er_rejections": rejected,
                 "ambulance_wait_min": waited,
                 "time_to_treatment_min": None if treated_at is None else treated_at - call["minute"],
             })
@@ -246,6 +266,6 @@ def simulate(policy, config: Config = Config(), *, eta=dummy_eta) -> Result:
     env.run(until=env.all_of(handlers) & env.timeout(config.hours * 60))
 
     columns = ["id", "minute", "capability", "severity", "resource", "first_hospital",
-               "hospital_id", "transfers", "ambulance_wait_min", "time_to_treatment_min"]
+               "hospital_id", "transfers", "er_rejections", "ambulance_wait_min", "time_to_treatment_min"]
     table = pd.DataFrame(cases, columns=columns).sort_values("id", ignore_index=True)
     return Result(table, pd.DataFrame(history))
