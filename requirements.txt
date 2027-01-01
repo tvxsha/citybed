@@ -4,6 +4,7 @@ sqlalchemy
 httpx
 pytest
 pandas
+openpyxl
 numpy
 scikit-learn
 joblib

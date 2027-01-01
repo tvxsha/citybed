@@ -1,0 +1,138 @@
+text,capability,severity
+"Cardiac arrest, Transfer",cardiac,1
+Chest pain,cardiac,2
+Chest pain,cardiac,2
+Chest pain,cardiac,2
+Chest pain,cardiac,2
+Chest pain,cardiac,3
+"Chest pain, Dizziness",cardiac,2
+"Chest pain, Jaw pain, L Arm pain",cardiac,2
+"Chest pain, N/V",cardiac,2
+"Chest pain, Nausea",cardiac,2
+"Chest pain, NSTEMI, Transfer",cardiac,2
+"Chest pain, Transfer",cardiac,2
+"Chest pain, Transfer",cardiac,2
+"Chest pain, Transfer",cardiac,3
+Palpitations,cardiac,2
+s/p cardiac arrest,cardiac,1
+Tachycardia,cardiac,2
+"Transfer, Abnormal EKG",cardiac,2
+"Weakness, Atrial fibrillation, Transfer",cardiac,2
+?INFECTION,general,3
+Abd pain,general,2
+Abd pain,general,2
+Abd pain,general,3
+ABD PAIN,general,3
+Abd pain,general,3
+Abd pain,general,3
+"Abd pain, Abdominal distention",general,3
+"Abd pain, Back pain",general,3
+"Abd pain, Back pain",general,3
+"Abd pain, Diarrhea, Vomiting",general,2
+"Abd pain, Dysuria",general,3
+"Abd pain, LEAKING ASCITES",general,2
+"Abd pain, N/V",general,2
+"Abd pain, N/V",general,3
+"Abd pain, n/v/d",general,2
+"Abd pain, n/v/d",general,3
+"Abd pain, Right sided abdominal pain",general,3
+"Abd pain, Transfer",general,3
+Abdominal distention,general,3
+"Abdominal distention, Abd pain, LETHAGIC",general,2
+"ABDOMINAL MASS, FEVER",general,3
+Allergic reaction,general,2
+B Leg swelling,general,3
+Back pain,general,3
+BRBPR,general,2
+BRBPR,general,2
+BRBPR,general,3
+Coffee ground emesis,general,2
+"Cough, Dyspnea",general,2
+"Cough, Dyspnea",general,2
+"Cough, Dyspnea",general,3
+"Dehydration, Fatigue",general,2
+"Dehydration, Nausea, Rash",general,3
+"Diarrhea, Hypotension",general,3
+"DIARRHEA,FEVER",general,2
+"DKA, Transfer",general,2
+Dyspnea,general,2
+Dyspnea,general,2
+Dyspnea,general,3
+Dyspnea,general,3
+Dyspnea on exertion,general,3
+"Dyspnea, Foot swelling",general,3
+"Dyspnea, Hypoxia",general,1
+"Dyspnea, Productive cough",general,2
+"Dyspnea, Transfer",general,2
+"Dyspnea, Transfer",general,2
+"Dyspnea, Transfer",general,2
+Epigastric pain,general,2
+Epigastric pain,general,3
+Eye pain,general,3
+FEVER,general,1
+"Fever, Neutropenia",general,2
+Hematemesis,general,2
+Hematuria,general,3
+"Hematuria, Dysuria",general,3
+HYPERGLYCEMIA,general,2
+Hypoglycemia,general,2
+HYPOTHERMIA,general,1
+ILI,general,2
+L Eye pain,general,3
+L Foot pain,general,3
+"L Foot swelling, L Foot pain",general,3
+L Knee pain,general,3
+L Leg DVT,general,2
+"LEFT EYE SWELLING, REDNESS",general,3
+LEFT HAND PAINS,general,3
+Lower back pain,general,2
+LOWER EXTREMITY PAIN,general,3
+N/V,general,3
+"N/V, Hyperglycemia",general,1
+"n/v/d, Abd pain",general,3
+PE,general,2
+R FOOT PAIN,general,3
+R Foot pain,general,3
+R FOOT ULCER/CELLULITIS,general,3
+R LEG CELLULITIS,general,3
+"R Leg pain, R Leg swelling",general,3
+"R Leg pain, R Leg swelling",general,3
+Rectal pain,general,3
+RIGHT EAR PAIN/DRAINAGE,general,2
+RIGHT FOOT INFECTION,general,3
+Right sided abdominal pain,general,3
+RLQ abdominal pain,general,3
+SHORTNESS OF BREATH,general,2
+SHORTNESS OF BREATH,general,3
+Suprapubic pain,general,3
+"Tachycardia, Hypoxia",general,1
+Toe pain,general,3
+"Transfer, Dyspnea",general,1
+"Transfer, PE",general,1
+Urinary retention,general,3
+"Urinary retention, Lower abdominal pain",general,3
+VOMITING BLOOD,general,2
+"Weakness, GI bleed",general,2
+"Dizziness, Diplopia",stroke,2
+Facial numbness,stroke,2
+"Headache, SAH, Transfer",stroke,2
+ICH,stroke,1
+"L Weakness, Unable to ambulate",stroke,3
+"Transfer, CVA",stroke,2
+Assault,trauma,3
+"Confusion, s/p Fall",trauma,2
+"Fatigue, s/p Fall",trauma,2
+Foot laceration,trauma,3
+"Head injury, Neck pain, s/p Fall",trauma,3
+"Head injury, s/p Fall",trauma,3
+"L Leg pain, s/p Fall",trauma,2
+LEFT HIP FX,trauma,3
+"Lower back pain, s/p Fall",trauma,3
+S/P FALL,trauma,2
+"s/p Fall, L Shoulder pain",trauma,3
+"s/p Fall, R Wrist pain, R Wrist injury",trauma,3
+"s/p Fall, SDH",trauma,2
+"s/p Fall, Transfer",trauma,3
+T-SPINE FX DISPLACEMENT,trauma,2
+"Transfer, MVC",trauma,2
+"Transfer, s/p Fall",trauma,2

@@ -1,0 +1,240 @@
+text,capability,severity
+"male 58, crushing chest pain going to left arm, sweating a lot",cardiac,1
+"collapsed at bus stand, no pulse, bystander doing CPR",cardiac,1
+"known heart patient fell unconscious, no heartbeat felt, CPR started",cardiac,1
+"severe chest pain with jaw pain, grey and cold, barely responding",cardiac,1
+"heart attack symptoms, BP dropping, going in and out of consciousness",cardiac,1
+"uncle collapsed while walking, no pulse, not breathing",cardiac,1
+"chest pressure like a heavy weight, soaked in sweat, short of breath",cardiac,1
+"patient in cardiac arrest, defibrillator used once",cardiac,1
+"sudden collapse at office, lips blue, heart patient",cardiac,1
+"no heartbeat on arrival, wife pressing on his chest",cardiac,1
+"crushing central chest pain, vomiting, skin cold and clammy",cardiac,1
+"patient blacked out after chest pain, breathing barely",cardiac,1
+"pulse 30, very pale, keeps passing out",cardiac,1
+"chest pain since 1 hr, known heart patient, awake and talking",cardiac,2
+"heart racing and dizzy, had stent last year",cardiac,2
+"angina pain not fully relieved by tablet, alert",cardiac,2
+"chest tightness since evening, diabetic, breathing ok",cardiac,2
+"fast irregular heartbeat, feels weak, conscious",cardiac,2
+"heart failure patient, legs swollen, breathless at night",cardiac,2
+"fainted once, pulse slow at 42, awake now",cardiac,2
+"pain in centre of chest when climbing, had angioplasty",cardiac,2
+"burning chest pain with nausea, age 60, smoker",cardiac,2
+"squeezing feeling in chest for an hour, sitting and talking",cardiac,2
+"heart beating out of rhythm, tired and light headed",cardiac,2
+"known angina, pain came back twice today",cardiac,2
+"breathless on lying flat, heart failure on medicine",cardiac,2
+"palpitations on and off since morning, feels ok now",cardiac,3
+"mild chest discomfort after climbing stairs, gone now, wants check up",cardiac,3
+"heart flutter for few seconds yesterday, no symptoms now",cardiac,3
+"routine cardiology visit, stable, needs transport",cardiac,3
+"slight chest pain on pressing, started after exercise",cardiac,3
+"BP reading slightly high at home, feels normal",cardiac,3
+"follow up after stent, no pain, no breathlessness",cardiac,3
+"pacemaker battery check, no complaints",cardiac,3
+"mild palpitations after coffee, feels fine",cardiac,3
+"wants ECG done, had palpitations last month",cardiac,3
+"BP medicine finished, no symptoms",cardiac,3
+"short flutter in chest after stress, normal now",cardiac,3
+"heart check after bypass, walking and eating well",cardiac,3
+"face drooping on one side, cannot speak, right arm weak, started 20 min ago",stroke,1
+"elderly woman found unresponsive, one side of body not moving",stroke,1
+"sudden collapse, one pupil big, not responding",stroke,1
+"mouth pulled to left, no speech, right side paralysed since 30 min",stroke,1
+"woman cannot move left arm and leg, drowsy and vomiting",stroke,1
+"suddenly stopped talking, eyes turned to one side, arm limp",stroke,1
+"brain bleed suspected, severe headache then unconscious",stroke,1
+"dropped his cup, face droop, gibberish speech, getting sleepy",stroke,1
+"left side completely weak, cannot swallow, started now",stroke,1
+"cannot speak or swallow, one arm hanging, began just now",stroke,1
+"sudden weakness of whole right side, now unconscious",stroke,1
+"eyes rolled to one side, face pulled, not answering",stroke,1
+"collapsed with terrible headache, one side not moving",stroke,1
+"sudden slurred speech and confusion, diabetic, 66 yrs",stroke,2
+"sudden numbness in left arm and leg, can still walk with help",stroke,2
+"worst headache of life, vomiting, blurred vision, BP 200",stroke,2
+"sudden trouble finding words, otherwise awake and sitting",stroke,2
+"right hand clumsy and numb since morning, talking",stroke,2
+"sudden dizziness, unsteady walking, vomiting, high BP",stroke,2
+"lost vision in left half suddenly, alert",stroke,2
+"slight face droop noticed on waking, can speak",stroke,2
+"confused since 2 hours, one leg dragging",stroke,2
+"sudden severe headache with stiff neck, awake",stroke,2
+"words coming out jumbled, can walk",stroke,2
+"one side of face feels numb, alert",stroke,2
+"sudden blurred vision and poor balance, sitting up",stroke,2
+"left hand keeps dropping things since today, talking clearly",stroke,2
+"slurred speech for 5 minutes yesterday, normal today",stroke,3
+"old stroke patient, mild weakness same as before, needs review",stroke,3
+"had mini stroke last month, here for scan, no symptoms",stroke,3
+"numbness in toes for weeks, walking normally",stroke,3
+"post stroke physiotherapy pick up, stable",stroke,3
+"speech slightly slow since old stroke, no change",stroke,3
+"brief tingling in face two days ago, gone now",stroke,3
+"mild weakness in one hand for months, no new problem",stroke,3
+"needs transport to neurology clinic, stable",stroke,3
+"old TIA patient, routine scan appointment",stroke,3
+"hand tingling on and off for months, no weakness",stroke,3
+"recovering from stroke, needs ride to therapy",stroke,3
+"speech same as usual after old stroke, family wants review",stroke,3
+"bike hit by lorry, unconscious, heavy bleeding from head",trauma,1
+"fell from 3rd floor, not responding, leg bent badly",trauma,1
+"hit and run, man thrown, not moving, blood from ears",trauma,1
+"stabbed in chest, struggling to breathe",trauma,1
+"arm cut off by machine, blood spurting",trauma,1
+"crushed under wall, trapped, pulse weak",trauma,1
+"train accident, both legs crushed, losing consciousness",trauma,1
+"gunshot to stomach, pale and sweating",trauma,1
+"car overturned, passenger unresponsive, neck injury",trauma,1
+"motorbike under bus, rider not breathing properly",trauma,1
+"deep neck cut, bleeding will not stop",trauma,1
+"building collapse, man buried, faint voice",trauma,1
+"fell from electric pole height, skull open, no response",trauma,1
+"car accident, driver awake, severe leg pain, bone visible",trauma,2
+"fell off ladder, hit head, vomited once, awake",trauma,2
+"deep cut on hand from machine, bleeding controlled with cloth",trauma,2
+"broken wrist after fall, fingers moving, painful",trauma,2
+"old lady slipped, hip pain, cannot stand",trauma,2
+"glass cut on forearm, needs stitches, bleeding slowed",trauma,2
+"hit by cycle, knocked head, confused for a minute, now ok",trauma,2
+"shoulder dislocated during kabaddi, severe pain",trauma,2
+"dog bite on hand, deep teeth marks",trauma,2
+"rib pain after car crash, breathing ok, awake",trauma,2
+"knee bent wrong way after tackle, severe pain",trauma,2
+"nail went through foot, still stuck, awake",trauma,2
+"hit on head with stick, large lump, headache",trauma,2
+"fell from tree, back pain, can move legs",trauma,2
+"slipped in bathroom, ankle swollen, can sit",trauma,3
+"small cut on knee after bike skid, walking fine",trauma,3
+"sprained ankle playing, can walk with limp",trauma,3
+"minor graze on elbow, cleaned already",trauma,3
+"bumped head lightly, no vomiting, playing normally",trauma,3
+"finger jammed in door, small swelling",trauma,3
+"bruise on thigh after fall, no fracture",trauma,3
+"stepped on nail, small wound, bleeding stopped",trauma,3
+"neck stiff after minor car bump, moving fine",trauma,3
+"small cut on chin, bleeding stopped",trauma,3
+"sore shoulder after fall, moving it fine",trauma,3
+"toe stubbed, nail broken, walking",trauma,3
+minor scratches after cycle slip,trauma,3
+"newborn not breathing, just delivered at home",neonatal,1
+"baby 2 days old turning blue, not feeding",neonatal,1
+"baby born in auto, not crying, blue",neonatal,1
+"3 day old infant stopped breathing, parents giving breaths",neonatal,1
+"newborn having seizures, limp, cold",neonatal,1
+"premature delivery at home 28 weeks, baby gasping",neonatal,1
+"newborn floppy and pale, not waking up",neonatal,1
+"just delivered baby, heart rate very slow, no cry",neonatal,1
+"infant 1 week choking on milk, turned blue",neonatal,1
+"newborn grey and not responding, born minutes ago",neonatal,1
+"day old baby gasping, heart rate low",neonatal,1
+"premature infant not breathing, mother delivering second twin",neonatal,1
+"newborn cold, blue, no movement",neonatal,1
+"premature baby 32 weeks, breathing fast, needs NICU transfer",neonatal,2
+"5 day old baby high fever, sleepy, feeding poorly",neonatal,2
+"newborn with yellow skin and eyes, very sleepy",neonatal,2
+"born yesterday, breathing fast, chest pulling in",neonatal,2
+"newborn temperature 39, not feeding well",neonatal,2
+"8 day old vomiting green, belly swollen",neonatal,2
+"low birth weight baby 1.6 kg, needs incubator transfer",neonatal,2
+"baby 3 days old very yellow, hard to wake",neonatal,2
+"preterm twins need shifting to neonatal ICU, on oxygen",neonatal,2
+"newborn cord bleeding, soaked cloth, baby awake",neonatal,2
+one week old breathing fast and refusing milk,neonatal,2
+newborn with fever and weak cry,neonatal,2
+"premature baby needs incubator, oxygen running",neonatal,2
+"3 day old not passed urine, sleepy",neonatal,2
+"1 week old baby mild jaundice, feeding well, referred for check",neonatal,3
+"newborn crying a lot, feeding ok, parents worried",neonatal,3
+"10 day old with mild rash, feeding normally",neonatal,3
+"newborn slight cold, drinking milk well",neonatal,3
+"baby 2 weeks, vaccination visit transport",neonatal,3
+"newborn with slight yellow eyes, active and feeding",neonatal,3
+"week old infant hiccups often, parents asking advice",neonatal,3
+"newborn cord stump check, no redness, no fever",neonatal,3
+"born 4 days ago, weight follow up, doing well",neonatal,3
+"newborn sneezing, feeding normally",neonatal,3
+"two week old baby with dry skin, active",neonatal,3
+"newborn routine check after home birth, doing well",neonatal,3
+"5 day old spits up a little milk, gaining weight",neonatal,3
+"gas cylinder blast, burns on face and chest, trouble breathing",burns,1
+"pulled from house fire, burns over half the body, barely awake",burns,1
+"trapped in burning room, soot around mouth, coughing black",burns,1
+"flames on clothes, burns to chest back and arms, confused",burns,1
+"whole body scalded by boiling water, toddler, shivering",burns,1
+"factory blast, skin burnt on face, voice hoarse",burns,1
+"electrocuted by live wire, unconscious, burnt hands",burns,1
+"acid attack on face and neck, eyes affected, breathing hard",burns,1
+"house fire, 60 percent burns, pulse weak",burns,1
+"kitchen gas fire, face and airway burnt, hard to breathe",burns,1
+"burns over chest, back and legs, drifting off",burns,1
+"pulled out of burning car, skin black, not responding",burns,1
+"toddler sat in boiling pot, large burns, pale",burns,1
+"hot oil spilled on both arms and stomach, big blisters",burns,2
+"acid splashed on hand and neck at factory, severe pain",burns,2
+"electric shock burn on palm, awake, in pain",burns,2
+"boiling oil on hand, skin peeling, crying",burns,2
+"steam burn on forearm from cooker, large blister",burns,2
+"hot water on leg, red and blistered, child awake",burns,2
+"chemical burn on foot, washed with water, painful",burns,2
+"burn on both palms from hot iron rod, blisters",burns,2
+"firecracker burst in hand, burnt skin, awake",burns,2
+"exhaust pipe burn on leg, raw and weeping",burns,2
+"hot grease on arm, blisters forming",burns,2
+"cleaning acid on leg, skin red and raw",burns,2
+"palm burnt on stove, blistered, very painful",burns,2
+"scalded foot with kettle water, skin peeling",burns,2
+"small burn on finger from iron, no blisters",burns,3
+"steam burn on wrist, red and painful, cooled with water",burns,3
+slight burn on finger from matchstick,burns,3
+"hot tea on hand, slightly red, no blister",burns,3
+"sunburn on back, sore, otherwise well",burns,3
+"minor burn from oven, cooled, little pain",burns,3
+"burn wound dressing change, healing",burns,3
+"small scald on foot, skin intact",burns,3
+"old burn itching, wants ointment advice",burns,3
+tiny burn on wrist from candle,burns,3
+"slight sunburn on face, otherwise fine",burns,3
+"hair straightener burn on neck, small mark",burns,3
+"healing burn, needs new bandage",burns,3
+"severe allergic reaction, throat swelling, cannot breathe",general,1
+"unresponsive diabetic, sugar very low, breathing slow",general,1
+"having seizure for 10 minutes, not stopping",general,1
+"choking on food, cannot speak, turning blue",general,1
+"child pulled from water, no breathing",general,1
+"continuous fits since 12 minutes, foaming at mouth",general,1
+"nut allergy, lips and tongue swelling, wheeze",general,1
+"found unconscious, very low sugar, clammy",general,1
+"asthma, inhaler not working, too breathless to talk",general,1
+"very high fever, unresponsive, cold hands, rash spreading",general,1
+"throat closing after eating prawns, cannot talk",general,1
+"found cold and unresponsive at home, breathing slow",general,1
+"fits not stopping, lips blue",general,1
+"severe asthma, silent chest, exhausted",general,1
+"high fever 3 days with vomiting, very weak",general,2
+"vomiting blood, pale, stomach pain",general,2
+"snake bite one hour ago, leg swelling, conscious",general,2
+severe stomach pain right side with fever,general,2
+"black stools and weakness, feels faint",general,2
+"dehydrated after loose motions all day, dizzy",general,2
+"pregnant 8 months with bleeding, awake",general,2
+"sugar reading 450, vomiting, drowsy but answers",general,2
+"kidney stone pain, severe, cannot sit still",general,2
+"high fever with shaking chills, very tired",general,2
+"diabetic, sugar over 400, thirsty and vomiting",general,2
+"scorpion sting, severe pain and sweating, awake",general,2
+"blood in vomit twice, dizzy",general,2
+"cough and cold for 4 days, mild fever",general,3
+"stomach upset since yesterday, drinking water ok",general,3
+"common cold and body ache, eating ok",general,3
+"dialysis pick up, stable patient",general,3
+"mild headache since morning, no vomiting",general,3
+"ear pain for two days, no fever",general,3
+"prescription refill and check up, feels well",general,3
+"itchy rash on arm, no swelling, breathing fine",general,3
+"knee pain for months, needs clinic transport",general,3
+"runny nose and sneezing, no fever",general,3
+"constipation for three days, no severe pain",general,3
+needs bed transfer for planned scan,general,3
+"slight fever after vaccine, active",general,3
