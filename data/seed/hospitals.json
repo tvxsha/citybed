@@ -103,7 +103,7 @@
     "name": "Demo Hospital 8",
     "lat": 12.9459476,
     "lng": 79.1373874,
-    "capabilities": ["general", "cardiac", "trauma"],
+    "capabilities": ["general", "cardiac", "trauma", "burns"],
     "resources": {
       "general_bed": 25,
       "icu_bed": 6,
@@ -131,7 +131,7 @@
     "name": "Demo Hospital 10",
     "lat": 12.9343057,
     "lng": 79.1525620,
-    "capabilities": ["general", "cardiac", "stroke"],
+    "capabilities": ["general", "cardiac", "stroke", "burns"],
     "resources": {
       "general_bed": 28,
       "icu_bed": 7,
