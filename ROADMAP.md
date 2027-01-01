@@ -58,7 +58,7 @@ Tick these in the group chat, not here, so we don't all edit the same lines. Tvi
 ### Now
 - [x] **TV-1** · FastAPI app, database tables from the contract, and an empty router for every area · `backend/app/main.py`, `db.py`, `models.py`, `routers/` · 6h
 - [x] **TV-2** · React app with a route and an empty page for every screen · `frontend/` · 4h
-- [ ] **TV-3** · Notes reader: suggests emergency type and severity, compared with a keyword baseline. Start with about 30 sample notes · `ml/notes/model.py`, `ml/notes/data/sample.csv`, `tests/test_notes.py` · 6h
+- [x] **TV-3** · Notes reader: suggests emergency type and severity, compared with a keyword baseline. Start with about 30 sample notes · `ml/notes/model.py`, `ml/notes/data/sample.csv`, `tests/test_notes.py` · 6h
 - [x] **TV-4** · Generate dummy bed history by hour and weekday · `ml/forecast/dummy_data.py` · 3h
 - [x] **TV-5** · Bed forecast for 15–60 minutes ahead, compared with "the last reported number stays the same" · `ml/forecast/train.py`, `ml/forecast/predict.py`, `tests/test_forecast.py` · 7h
 
