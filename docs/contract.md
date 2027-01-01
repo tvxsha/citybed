@@ -80,7 +80,7 @@ trust_score(minutes_since_update, recent_rejections, recent_alerts) -> float   #
 predict_p_bed(resource, reported_free, minutes_since_report, at_time, minutes_ahead) -> float   # 0 to 1
 rank_hospitals(emergency, hospitals, top_n=3) -> list[dict]
 read_notes(text) -> dict      # capability, severity, confidence
-transcribe(audio_path) -> dict   # text, language
+transcribe(audio_path) -> dict   # text
 on_alert_reply(alert_id) -> None   # Vedant: updates the case, reroutes if rejected
 ```
 

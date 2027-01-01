@@ -1,0 +1,661 @@
+text,capability,severity
+right forearm burn,burns,3
+ascites tapping,general,3
+"distension, abd",general,3
+"pain, chest",cardiac,3
+LBP - Low back pain,general,3
+acute epigastric pain,general,3
+"pain, leg",general,3
+abd pain,general,3
+headache,general,3
+Gingival swelling,general,3
+Finger Injury,trauma,3
+skin rash,general,3
+Lt. hip joint pain,trauma,3
+face laceration,general,3
+"pain, arm",general,3
+Seizure Like Activity,general,3
+post seizure,trauma,3
+vomiting,general,3
+palpitation,cardiac,3
+syncope,general,3
+"injury, finger",trauma,3
+syncope,general,3
+hyperventilation,general,3
+involuntary movt.,general,3
+Urticarial rash,general,3
+throat pain,general,3
+"swelling, facial",trauma,3
+post seizure,general,3
+dyspnea,general,3
+needle stick injury,trauma,3
+palpitation,cardiac,3
+fever,general,2
+abd pain,general,2
+fever,general,3
+vomiting,general,3
+lip laceration,trauma,3
+"leg pain, Lt.",general,3
+left wrist swelling,general,3
+abd pain,general,3
+chest pain rt,general,3
+epigastric pain,general,3
+tooth pain,general,3
+acute epigastric pain,general,3
+"Edema, Cheek",general,3
+"pain, low back",trauma,3
+"pain, low back",general,3
+"pain, back",cardiac,3
+"pain, low back",general,3
+"pain, abdominal",general,3
+"Pain, Hip",general,3
+Elbow Injury,trauma,3
+fever,general,2
+both leg pain,general,3
+"ocular pain, Lt.",general,3
+leg pain left,general,3
+headache,general,2
+Arm Injury,trauma,3
+HA,general,2
+vomiting,general,3
+dyspnea,general,1
+"Blood Pressure, Low",general,1
+"Blood Pressure, Low",general,1
+syncope,trauma,3
+general weakness,general,2
+dyspnea,general,3
+general weakness,general,3
+fever & chill,general,2
+acute dyspnea,general,1
+general weakness,general,3
+vomiting,general,3
+weakness,general,3
+dizziness,general,3
+general weakness,general,3
+low Hb,general,3
+mental change,general,1
+Motor weakness,stroke,1
+fever,general,2
+fever,general,2
+Catheter removal,general,3
+melena,general,1
+Drug Intoxication,general,2
+limb paresthesia,general,3
+fever,general,2
+fever,general,2
+Urticarial rash,general,3
+FB in eye,general,3
+abdomen discomfort,general,3
+hand tingling sense,trauma,3
+chest wall pain left,general,3
+head trauma,trauma,3
+HA,trauma,3
+scalp lac.,trauma,3
+vaginal bleeding,general,2
+vomiting,general,3
+Ankle Injury,trauma,3
+Arm Injury,trauma,3
+"Discomfort, Chest",cardiac,2
+"pain, flank",general,3
+Urticarial rash,general,3
+"pain, chest",general,2
+abd pain,general,3
+"pain, low back",general,3
+"pain, chest",general,2
+LBP - Low back pain,trauma,3
+fever,general,3
+for A/tapping,general,3
+"Discomfort, Chest",trauma,3
+HA,general,3
+headache,general,3
+acute epigastric pain,general,3
+throat pain,general,3
+ocular pain,general,3
+PTx - Pneumothorax,general,3
+abd pain,general,3
+abd pain,general,3
+left knee swelling,general,3
+sorethroat,general,3
+"laceration, chin",trauma,3
+abd pain,general,3
+acute epigastric pain,general,3
+Vaginal Bleeding,general,3
+"Burn, arm",burns,3
+abd pain,general,3
+epigastric pain,general,3
+dysuria,general,3
+"pain, chest",general,2
+Gingival bleeding,general,3
+anal bleeding,general,3
+"pain, chest",general,3
+"swelling, neck",general,3
+headache,general,3
+FB in pharynx,general,3
+abdomen pain,general,3
+"injury, finger",trauma,3
+abd pain,general,3
+vomiting,general,3
+Knee Injury,trauma,3
+LBP - Low back pain,trauma,3
+headache,general,3
+facial injury,trauma,3
+epigastric pain,general,3
+eyebrow laceration,trauma,3
+abd pain,general,3
+"pain, foot",trauma,3
+"pain, chest",general,3
+vomiting,general,3
+vaginal spotting,trauma,3
+abdomen pain,general,3
+anxiety,general,3
+myalgia,general,3
+headache,general,3
+headache,general,3
+"pain, low back",general,3
+Rt abd pain,general,3
+RLQ abd. pain,general,3
+Lt flank pain,trauma,3
+left eyelid laceration,trauma,3
+sorethroat,general,3
+epigastric pain,general,3
+Midmenstrual pain,general,3
+Eye Injury,general,3
+Lt flank pain,general,3
+cough,general,3
+abd pain,general,3
+painful skin lesion,general,3
+Rt abd pain,general,3
+upper abdominal pain,general,3
+RLQ pain,general,3
+"bleeding, knee",general,3
+headache,general,3
+Rt. flank pain,general,3
+HA,general,3
+abdomen pain,general,3
+"pain, neck",trauma,3
+whirling type vertigo,general,3
+rt flank pain,general,3
+rt. side neck pain,general,3
+finger laceration wound,trauma,3
+head trauma,trauma,3
+pain on Knee,general,3
+abd pain,general,3
+both leg pain,general,3
+abd pain,general,3
+epigastric pain,general,3
+for medication,general,3
+"pain, flank",general,3
+LLQ pain,general,3
+abd pain,general,3
+headache,general,3
+head trauma,trauma,3
+VOIDING PAIN,general,3
+"pain, chest",general,2
+"Pain, Eye",general,3
+left thigh swelling,general,3
+abd pain,general,3
+epigastric pain,general,3
+backache,general,3
+fever,general,3
+abd pain,general,3
+headache,general,3
+alcohol smell,general,3
+abd pain,general,3
+abdomen pain,general,3
+Voiding Failure,general,3
+fever,general,3
+distended abdomen,general,3
+ascites tapping,general,3
+"pain, chest",general,3
+"discomfort, chest",general,2
+"pain, chest",general,2
+palpitation,cardiac,3
+Ankle Injury,trauma,3
+right forearm laceration,trauma,3
+Ankle Injury,trauma,3
+mandibular pain,trauma,3
+Toe injury,trauma,3
+both leg pain,general,3
+abd pain,general,3
+"otalgia, Rt.",general,3
+"pain, chest",trauma,3
+"otalgia, Lt.",general,3
+Ankle Injury,trauma,3
+abd pain,general,3
+"Pain, Hand",trauma,3
+facial injury,trauma,3
+abd pain,general,3
+facial injury,trauma,3
+Arm Injury,trauma,3
+Foot Injury,general,3
+cough,general,3
+abd pain,general,3
+ankle pain,trauma,3
+Toe redness,general,3
+abd pain,general,3
+ear pain lt,general,3
+toothache,general,3
+"injury, finger",trauma,3
+"pain, chest",general,3
+facial injury,trauma,3
+Rt abd pain,general,3
+"pain, foot",trauma,3
+epigastric pain,general,3
+RLQ abd. pain,general,3
+"Discomfort, Chest",general,3
+facial injury,trauma,3
+left eye swelling,general,3
+"pain, abdominal",general,3
+abd pain,general,3
+"wrist pain, Lt",trauma,3
+epigastric pain,general,3
+abd pain,general,3
+low abdominal pain,general,3
+hypertension,general,3
+Head Injury,general,3
+Rt abd pain,general,3
+"shoulder pain, Lt",trauma,3
+right leg injury,trauma,3
+"leg swelling, Lt.",general,3
+abd pain,general,3
+abd pain,general,3
+dizziness,general,3
+"leg swelling, Lt.",general,3
+vomiting,general,3
+abd pain,general,3
+"pain, chest",general,2
+"leg pain, Rt.",general,3
+Femur Lesion,trauma,3
+abd pain,general,3
+abd pain,general,3
+abd pain,general,3
+abd pain,general,3
+HA,general,3
+abd pain,general,3
+Hand Injury,trauma,3
+headache,trauma,3
+"pain, abdominal",general,3
+"pain, abdominal",general,3
+finger lac.,trauma,3
+RLQ pain,general,3
+right shoulder pain,trauma,3
+epigastric pain,general,3
+abd pain,general,3
+foot swelling,trauma,3
+abd pain,general,3
+Finger Injury,trauma,3
+"pain, abdominal",general,3
+Wrist Injury,trauma,3
+myalgia,general,3
+abd pain,general,3
+abd pain,general,3
+abd pain,general,3
+skin rash,general,3
+abd pain,trauma,3
+sorethroat,general,3
+fever,general,3
+head injury,trauma,3
+elbow painful swelling,general,3
+headache,general,3
+abd pain,general,3
+"pain, chest wall, Rt",trauma,3
+"pain, flank",general,3
+"Pain, Hip",trauma,3
+ankle pain,trauma,3
+LBP - Low back pain,trauma,3
+backache,general,3
+Ankle Injury,trauma,3
+epigastric pain,general,3
+Foot Injury,trauma,3
+"injury, ankle",trauma,3
+"injury, ankle",trauma,3
+FB in eye,general,3
+abdomen pain,general,3
+abdomen pain,general,3
+dizziness,stroke,3
+abd pain,general,3
+Chin swelling,general,3
+epigastric pain,general,3
+"pain, chest",cardiac,2
+abdomen pain,general,3
+abd pain,general,3
+Lt. hip joint pain,trauma,3
+abd pain,general,3
+"pain, abdominal",general,3
+abd pain,general,3
+left leg pain,general,3
+abd pain,general,3
+voiding difficulty,general,3
+myalgia,general,3
+abd pain,general,3
+Ankle Injury,trauma,3
+"pain, abdominal",general,3
+abd pain,general,3
+leg pain,stroke,3
+Urticarial rash,general,3
+headache,general,3
+abd pain,general,3
+"shoulder pain, both",general,3
+"shoulder pain, Rt",trauma,3
+lower chest wall pain,general,3
+headache,general,3
+"pain, tooth",general,3
+"Burn, hand",burns,3
+general ache,general,3
+"pain, chest",general,2
+"pain, chest",general,2
+visual disturbance,trauma,3
+leg pain,trauma,3
+abd pain,general,3
+Finger Injury,trauma,3
+"pain, abdominal",general,3
+abd pain,general,3
+RLQ pain,general,3
+headache,general,3
+Wrist Injury,trauma,3
+"pain, flank",general,3
+"pain, arm",trauma,3
+"pain, low back",general,3
+ocular pain,general,3
+bee sting,general,3
+"pelvic pain, Lt",trauma,3
+right elbow pain,trauma,3
+facial injury,trauma,3
+Rt. shoulder pain,trauma,3
+"pain, flank",general,3
+abd pain,general,3
+"pain, facial",trauma,3
+epigastric pain,general,3
+abd pain,general,3
+general weakness,general,3
+myalgia,general,3
+leg pain,general,3
+buttock pain,general,3
+abd pain,general,3
+abd pain,general,3
+wrist laceration,trauma,3
+both shoulder pain,trauma,3
+abd pain,general,3
+"Injury, Leg",trauma,3
+COCCYGEAL PAIN,trauma,3
+abd pain,general,3
+Lt flank pain,general,3
+Lt flank pain,general,3
+abd pain,general,3
+Lt flank pain,general,3
+abd pain,general,3
+LLQ pain,general,3
+leg pain,general,3
+"Flank pain, Rt.",general,3
+epigastric pain,general,3
+epigastric pain,general,3
+"pain, low back",general,3
+"tooth pain, Lt",general,3
+abd pain,general,3
+"pain, shoulder",trauma,3
+finger pain,trauma,3
+abdomen pain,general,2
+HA,general,2
+"pain, chest",general,2
+dyspnea,general,3
+dizziness,general,3
+for PEG tube change,general,3
+Rt.arm weakness,general,3
+general weakness,general,3
+high BSL,general,3
+dyspnea,general,3
+"Discomfort, Chest",cardiac,2
+sezure like motion,general,3
+dizziness,general,3
+dizziness,general,3
+general weakness,general,3
+vomiting,general,3
+dizziness,general,3
+Nasal swelling,general,3
+Sudden hearing loss,general,3
+for A/tapping,general,3
+hematemesis,general,2
+distended abdomen,general,3
+dizziness,general,3
+"distension, abd",general,3
+decreased activity,general,3
+for ascites tapping,general,3
+fever,general,3
+sleeping tendency,general,2
+hematochezia,general,2
+"distension, abd",general,3
+vomiting,general,3
+sezure like motion,general,3
+fever,general,2
+rt. side weakness,stroke,3
+post seizure,general,2
+"Retention, Bladder",general,3
+Free voiding,general,3
+facial injury,trauma,3
+Amnesia,general,3
+dyspnea,general,3
+dizziness,general,3
+fever,general,3
+dyspnea,general,3
+for PEG tube change,general,3
+anxiety,general,3
+fever,general,2
+epistaxis,general,3
+mental change,general,1
+right hip pain,general,3
+"F/C, C/S",general,3
+for L-tube insertion,general,3
+"swelling, facial",trauma,3
+fever,general,2
+dyspnea,general,2
+"Discomfort, Chest",general,3
+hypoglycemic symptom,general,2
+epistaxis,general,3
+anxiety,cardiac,3
+Voice changes,general,3
+abnormal lab.,cardiac,3
+vomiting,general,3
+general weakness,general,3
+dyspnea,general,2
+mental change,cardiac,1
+dizziness,general,3
+dyspnea,general,2
+dyspnea,cardiac,2
+anemia w/u,general,3
+DZ - Dizziness,general,3
+"Discomfort, Chest",general,2
+forehead laceration,trauma,3
+post seizure,general,3
+altered mentality,general,2
+eye discomfort,general,3
+po medication,general,3
+finger laceration,trauma,3
+Sexual Abuse of Adult,general,3
+"DI, drug intoxication",general,2
+"bleeding, gingival",general,3
+"laceration, scalp",trauma,3
+nasal injury,trauma,3
+Near syncope,general,3
+po medication,general,3
+post seizure,general,2
+syncope,general,3
+vomiting,general,3
+sexual violence,general,3
+eyelid laceration,trauma,3
+dizziness,general,3
+finger laceration,trauma,3
+vomiting,general,3
+sexual violence,general,3
+vomiting,general,3
+dizziness,general,3
+"laceration, chin",trauma,3
+"F/C, C/S",general,3
+general weakness,general,3
+cough,general,3
+depression,general,3
+dizziness,general,3
+hematemesis,general,2
+fever,general,2
+"alcohol smelling state, drunken state",general,3
+Facial Palsy,general,3
+finger laceration,trauma,3
+eyebrow laceration,trauma,3
+skin rash,general,3
+diarrhea,general,3
+fever,general,3
+post seizure,general,3
+epistaxis,general,3
+seizure,general,1
+eye discomfort,general,3
+Delusional Idea,general,3
+dyspnea,general,3
+DZ - Dizziness,general,3
+cerebral concussion,trauma,3
+anxiety,general,3
+Vaginal Bleeding,general,3
+vaginal bleeding,general,3
+abd pain,general,3
+face laceration,trauma,3
+vaginal bleeding,general,3
+dizziness,general,3
+fever,general,3
+Vaginal Bleeding,general,2
+anxiety,general,3
+anxiety,general,3
+sexual violence,general,3
+scratch wound,trauma,3
+facial injury,general,3
+scalp lac.,trauma,3
+diarrhea,general,3
+"distension, abd",general,3
+facial palsy left,general,3
+FB in esophagus,general,3
+forehead laceration,trauma,3
+left side weakness,general,2
+epistaxis,trauma,3
+Facial Palsy,general,3
+dizziness,general,3
+skin defect,trauma,3
+fever,general,3
+dizziness,general,3
+general weakness,general,3
+"alcohol smelling state, drunken state",general,3
+dizziness,general,3
+knee pain,general,3
+facial injury,trauma,3
+dizziness,general,3
+dyspnea,general,2
+finger laceration,trauma,3
+"DI, drug intoxication",general,2
+eyelid laceration,trauma,3
+Urticarial rash,general,3
+skin defect,trauma,3
+Vaginal Bleeding,general,3
+CT film copy,general,3
+altered mentality,general,3
+dizziness,general,3
+hematemesis,general,2
+dizziness,general,3
+dizziness,general,3
+head injury,trauma,3
+dysarthria,stroke,3
+urinary Sx.-symptom,general,3
+syncope,general,3
+for examination,general,3
+voiding difficulty,general,3
+right side weakness,general,3
+desaturation,general,2
+eyebrow laceration,trauma,3
+eye trauma,trauma,2
+facial lesion,general,3
+palpitation,cardiac,3
+dysarthria,stroke,3
+itching,general,3
+copy,stroke,3
+facial palsy left,general,3
+DZ - Dizziness,general,3
+dyspnea,general,3
+Dental Problem,general,2
+skin rash,general,3
+PTBD malfunction,general,3
+PTBD malfunction,general,3
+Lt. side weakness,stroke,3
+arrest,cardiac,1
+"distension, abd",general,3
+hiccup,general,3
+rigth side weakness,general,2
+"distension, abd",general,3
+confuse mentality,general,2
+dyspnea,general,3
+palpitation,cardiac,3
+cough,cardiac,3
+Motor weakness,stroke,3
+hematemesis,general,2
+myalgia,general,3
+general weakness,general,3
+rotatory vertigo,general,3
+dysarthria,stroke,3
+dizziness,general,3
+dysarthria,stroke,3
+vomiting,general,3
+Urticarial rash,general,3
+AVF malfunction,general,3
+general weakness,general,3
+drowsy mentality,general,2
+post seizure,general,2
+Motor weakness,stroke,3
+hematochezia,general,3
+altered mental change,stroke,1
+hypoglycemic,general,2
+dyspnea,general,3
+Catheter removal,general,3
+hematochezia,general,3
+dizziness,general,3
+rotatory vertigo,general,3
+hematuria,general,3
+dyspnea,general,2
+L side weakness,stroke,2
+palpitation,cardiac,3
+voiding difficulty,general,3
+rigth side weakness,general,3
+PTBD leaukage,general,3
+dyspnea,general,3
+BST high,general,2
+epistaxis,general,3
+numbness,general,3
+dyspnea,general,3
+Seizure Like Activity,general,3
+dizziness,general,3
+fever,general,3
+dizziness,general,2
+mental change,general,2
+mental change,trauma,1
+acute dyspnea,general,3
+altered mentality,trauma,2
+hematemesis,general,3
+dizziness,general,3
+dizziness,general,3
+dizziness,general,3
+general weakness,general,3
+cold,general,3
+abnormal lab.,general,3
+fever,general,3
+tachycardia,cardiac,3
+acute dyspnea,general,1
+general weakness,general,3
+"Numbness, Arm",general,3
+syncope,general,2
+hypoglycemic symptom,general,2
+epistaxis,general,3
+perm cath. malfunction,general,3
+dyspnea,general,3
+acute dyspnea,general,3
+dyspnea,general,3
+dizziness,general,3
+dizziness,general,3
+hand laceration,trauma,3
+dysarthria,stroke,3
+medication,general,3
+dizziness,general,3
+Hyperkalemia (disorder),general,3
+Drug Allergy,general,3

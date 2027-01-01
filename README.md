@@ -33,7 +33,7 @@ The nearest hospital may not have a free ICU bed, a ventilator or the right spec
 **Smart features**
 - Bed availability forecast
 - Notes reader that suggests emergency type and severity
-- Hindi, Tamil and English speech input
+- English speech input
 - Ambulance pre-positioning
 - Reinforcement learning dispatch experiment
 

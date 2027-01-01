@@ -1,0 +1,73 @@
+text,capability,severity
+"man 50s grabbed his chest n went down, not waking up",cardiac,1
+"cardiac arrest at gym, shock given by AED",cardiac,1
+"dad slumped over at dinner, cant find a pulse",cardiac,1
+"huge pressure on chest, sweating buckets, lips going blue",cardiac,1
+"tightness in chest when walking, had bypass 2 yrs back",cardiac,2
+"heartbeat very fast 160, feels faint but talking",cardiac,2
+"irregular heartbeat, ankles swollen, breathless lying down",cardiac,2
+"chest pain came back after stent, can still talk",cardiac,2
+"skipped beats sometimes, no pain, wants ECG",cardiac,3
+"pacemaker check due, feeling fine",cardiac,3
+"BP little high, no chest pain, asking for advice",cardiac,3
+"felt heart race last night, fine today",cardiac,3
+"husband suddenly cant talk or lift his arm, mouth crooked",stroke,1
+"found on floor, left side dead weight, snoring breathing",stroke,1
+"half his face dropped, arm useless, now wont wake",stroke,1
+"sudden terrible headache, threw up then passed out",stroke,1
+"cant see from one eye suddenly, speech bit unclear, sitting up",stroke,2
+"walking like drunk since 1 hour, tingling on right side, alert",stroke,2
+"sudden loss of balance and double vision, BP 190",stroke,2
+"mixing up words since lunch, walks ok",stroke,2
+"tingling in fingers last week, none now, had TIA before",stroke,3
+"physio patient after stroke last year, routine transport",stroke,3
+"mild hand weakness months, walking and talking normally",stroke,3
+"had TIA in june, booked for brain scan",stroke,3
+"car flipped over, man trapped, not answering",trauma,1
+"knife wound in belly, blood everywhere, going pale",trauma,1
+"pedestrian run over, both legs crushed, barely conscious",trauma,1
+"fell off roof, blood from head, no answer",trauma,1
+"auto overturned, shoulder out of place, crying in pain",trauma,2
+"dog bite on leg, deep wound, bleeding slowed",trauma,2
+"cricket ball to the eye, swollen shut, vision blurred",trauma,2
+"fingers caught in grinder, bone showing, awake",trauma,2
+"twisted knee playing football, can walk slowly",trauma,3
+"scraped elbow falling off cycle, no bleeding now",trauma,3
+"bruise on arm after bumping door, wants checking",trauma,3
+"slipped on stairs, sore back, walking about",trauma,3
+"just born, blue and floppy, no cry",neonatal,1
+"infant 6 days having fits, lips blue",neonatal,1
+"home delivery, baby limp, gasping",neonatal,1
+"premature baby turned grey, stopped breathing",neonatal,1
+"twins born at 33 weeks, low weight, shift to NICU",neonatal,2
+"4 day baby wont wake to feed, feels hot",neonatal,2
+"new born grunting while breathing, pink colour",neonatal,2
+"9 day old, high temperature, hardly drinking",neonatal,2
+"12 day old, cord area slightly red, drinking milk fine",neonatal,3
+"baby born last week, rash on cheeks, active",neonatal,3
+"newborn weight check, no fever, no problem",neonatal,3
+"week old baby, tiny rash, feeding great",neonatal,3
+"petrol caught fire on him, skin peeling on face neck and chest",burns,1
+"child fell in boiling water, whole lower body, going quiet",burns,1
+"high voltage shock, thrown off pole, charred hands, not moving",burns,1
+"clothes caught fire, chest and neck burnt, wheezing",burns,1
+"chemical on forearm, skin white and painful",burns,2
+"boiling milk over thigh, skin coming off, screaming",burns,2
+"silencer burn on calf, large raw area",burns,2
+"pressure cooker burst, arm blistered, in agony",burns,2
+"sunburn on shoulders, red and sore",burns,3
+"touched hot pan, fingertip red",burns,3
+"old burn dressing change, healing well",burns,3
+"brushed against iron, small red line",burns,3
+"bee sting, face swelling fast, wheezing badly",general,1
+"drowning at pool, pulled out, not breathing",general,1
+"ate peanuts, tongue huge, struggling for air",general,1
+"fitting for 20 minutes, wont stop",general,1
+"throwing up blood since night, lightheaded",general,2
+"snake bite on foot, swelling going up, awake",general,2
+"severe pain right lower belly, cannot stand straight",general,2
+bad stomach cramps and fever since yesterday,general,2
+"sore throat and runny nose, no fever",general,3
+"needs transport for dialysis, stable",general,3
+"mild back pain since week, moving ok",general,3
+"blocked ear, no pain, wants appointment",general,3

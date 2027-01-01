@@ -11,7 +11,9 @@ Team: Tvisha, Vedant, Yaswitha
 - **Now** tasks can start today on dummy data. Other tasks wait for the item in *(needs …)*.
 - Names, formats and function inputs come from [docs/contract.md](docs/contract.md). Don't invent your own.
 - Before pushing: `python -m pytest` passes.
-- Hospitals and patients are all made up. Never add real patient data.
+- Use real public datasets where they exist, and made-up data only for the gaps. Credit every source in a README next to the data.
+- Patient data must come from a public dataset with names already removed. Never add data about anyone we know, or from a hospital directly.
+- Never show a real hospital's name with our made-up bed counts.
 
 ## Avoiding merge conflicts
 - Every file has one owner. Edit only the files listed on your own tasks.
@@ -68,7 +70,7 @@ Tick these in the group chat, not here, so we don't all edit the same lines. Tvi
 ### Later
 - [ ] **TV-9** · Retrain the bed forecast on simulator data; report results against the baseline · `ml/forecast/train.py`, `docs/results/forecast.md` · *(needs TV-5, VE-5)* · 5h
 - [ ] **TV-10** · Retrain the notes reader on the full notes file and connect it to the dispatcher form; the dispatcher always confirms · `ml/notes/model.py`, `backend/app/routers/notes.py`, `frontend/src/pages/Dispatcher.jsx` · *(needs TV-3, TV-6, YA-2)* · 3h
-- [ ] **TV-11** · Hindi/Tamil/English speech input using Whisper · `ml/speech/transcribe.py`, `backend/app/routers/notes.py`, `frontend/src/pages/Dispatcher.jsx` · *(needs TV-10, core gate)* · 8h
+- [ ] **TV-11** · English speech input using Whisper · `ml/speech/transcribe.py`, `backend/app/routers/notes.py`, `frontend/src/pages/Dispatcher.jsx` · *(needs TV-10, core gate)* · 8h
 
 ### Experiments
 - [ ] **EXP-3** · ER diagram · `docs/experiments/03_er_diagram.md` · 3h
@@ -103,8 +105,8 @@ Tick these in the group chat, not here, so we don't all edit the same lines. Tvi
 ## Yaswitha · City data, hospital and ER
 
 ### Now
-- [ ] **YA-1** · Made-up city: 12 hospitals and 10 ambulances with locations, beds and capabilities · `data/seed/hospitals.json`, `data/seed/ambulances.json` · 4h
-- [ ] **YA-2** · Write 300+ labelled dispatcher notes, including messy and mixed-language ones · `ml/notes/data/notes.csv` · 5h
+- [ ] **YA-1** · City data: take 12 real hospital locations around Vellore from [OpenStreetMap](https://overpass-turbo.eu/s/1ZBX) and give them made-up names, beds and capabilities. Add 10 made-up ambulances · `data/seed/hospitals.json`, `data/seed/ambulances.json`, `data/seed/README.md` · 4h
+- [ ] **YA-2** · Label the emergency type of about 250 real complaints from the public datasets used in TV-3. Write about 50 notes only for what they lack, such as newborn and burns cases · `ml/notes/data/notes.csv` · *(needs TV-3)* · 5h
 - [ ] **YA-3** · Travel time from distance and average speed · `backend/app/services/eta.py`, `tests/test_eta.py` · 3h
 - [ ] **YA-4** · Trust score: a simple formula that drops when data is old or patients get rejected · `backend/app/services/trust.py`, `tests/test_trust.py` · 5h
 
@@ -118,8 +120,7 @@ Tick these in the group chat, not here, so we don't all edit the same lines. Tvi
 
 ### Later
 - [ ] **YA-11** · Pre-positioning heatmap screen · `frontend/src/pages/Prepositioning.jsx` · *(needs TV-2, VE-8)* · 2h
-- [ ] **YA-12** · Test speech input on 30+ recordings made by the team; report results per language · `docs/results/speech.md` · *(needs TV-11)* · 4h
-
+- [ ] **YA-12** · Test speech input on 50 clips from [Svarah](https://huggingface.co/datasets/ai4bharat/Svarah) (Indian-accent English) and 10 emergency calls recorded by the team; report results for each · `docs/results/speech.md` · *(needs TV-11)* · 4h
 ### Experiments
 - [ ] **EXP-1** · Compare process models and justify our choice · `docs/experiments/01_process_model.md` · 3h
 - [ ] **EXP-2** · WBS in 4 ways: process, product, geographical, role · `docs/experiments/02_wbs.md` · 3h
