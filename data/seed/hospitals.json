@@ -1,0 +1,171 @@
+
+[
+  {
+    "id": "H01",
+    "name": "Demo Hospital 1",
+    "lat": 12.9249395,
+    "lng": 79.1358748,
+    "capabilities": ["cardiac", "stroke", "trauma", "neonatal", "general"],
+    "resources": {
+      "general_bed": 30,
+      "icu_bed": 8,
+      "ventilator": 5
+    },
+    "updated_at": "2027-01-01T11:30:00Z",
+    "trust": 0.95
+  },
+  {
+    "id": "H02",
+    "name": "Demo Hospital 2",
+    "lat": 12.8709241,
+    "lng": 79.0899190,
+    "capabilities": ["general", "trauma"],
+    "resources": {
+      "general_bed": 18,
+      "icu_bed": 3,
+      "ventilator": 2
+    },
+    "updated_at": "2027-01-01T11:30:00Z",
+    "trust": 0.88
+  },
+  {
+    "id": "H03",
+    "name": "Demo Hospital 3",
+    "lat": 12.9153169,
+    "lng": 79.0567052,
+    "capabilities": ["general", "cardiac"],
+    "resources": {
+      "general_bed": 22,
+      "icu_bed": 4,
+      "ventilator": 3
+    },
+    "updated_at": "2027-01-01T11:30:00Z",
+    "trust": 0.91
+  },
+  {
+    "id": "H04",
+    "name": "Demo Hospital 4",
+    "lat": 12.9370042,
+    "lng": 79.1629033,
+    "capabilities": ["general", "stroke", "trauma"],
+    "resources": {
+      "general_bed": 16,
+      "icu_bed": 5,
+      "ventilator": 3
+    },
+    "updated_at": "2027-01-01T11:30:00Z",
+    "trust": 0.89
+  },
+  {
+    "id": "H05",
+    "name": "Demo Hospital 5",
+    "lat": 12.9310563,
+    "lng": 79.1554011,
+    "capabilities": ["general", "trauma"],
+    "resources": {
+      "general_bed": 14,
+      "icu_bed": 2,
+      "ventilator": 1
+    },
+    "updated_at": "2027-01-01T11:30:00Z",
+    "trust": 0.86
+  },
+  {
+    "id": "H06",
+    "name": "Demo Hospital 6",
+    "lat": 12.9088334,
+    "lng": 79.1316354,
+    "capabilities": ["general", "cardiac"],
+    "resources": {
+      "general_bed": 20,
+      "icu_bed": 4,
+      "ventilator": 2
+    },
+    "updated_at": "2027-01-01T11:30:00Z",
+    "trust": 0.93
+  },
+  {
+    "id": "H07",
+    "name": "Demo Hospital 7",
+    "lat": 12.9684926,
+    "lng": 79.1369931,
+    "capabilities": ["general", "neonatal"],
+    "resources": {
+      "general_bed": 12,
+      "icu_bed": 3,
+      "ventilator": 2
+    },
+    "updated_at": "2027-01-01T11:30:00Z",
+    "trust": 0.87
+  },
+  {
+    "id": "H08",
+    "name": "Demo Hospital 8",
+    "lat": 12.9459476,
+    "lng": 79.1373874,
+    "capabilities": ["general", "cardiac", "trauma", "burns"],
+    "resources": {
+      "general_bed": 25,
+      "icu_bed": 6,
+      "ventilator": 4
+    },
+    "updated_at": "2027-01-01T11:30:00Z",
+    "trust": 0.94
+  },
+  {
+    "id": "H09",
+    "name": "Demo Hospital 9",
+    "lat": 12.9938366,
+    "lng": 79.1969506,
+    "capabilities": ["general", "burns", "trauma"],
+    "resources": {
+      "general_bed": 15,
+      "icu_bed": 4,
+      "ventilator": 2
+    },
+    "updated_at": "2027-01-01T11:30:00Z",
+    "trust": 0.90
+  },
+  {
+    "id": "H10",
+    "name": "Demo Hospital 10",
+    "lat": 12.9343057,
+    "lng": 79.1525620,
+    "capabilities": ["general", "cardiac", "stroke", "burns"],
+    "resources": {
+      "general_bed": 28,
+      "icu_bed": 7,
+      "ventilator": 4
+    },
+    "updated_at": "2027-01-01T11:30:00Z",
+    "trust": 0.96
+  },
+  {
+    "id": "H11",
+    "name": "Demo Hospital 11",
+    "lat": 12.9382969,
+    "lng": 79.1684776,
+    "capabilities": ["general", "neonatal", "trauma"],
+    "resources": {
+      "general_bed": 17,
+      "icu_bed": 3,
+      "ventilator": 2
+    },
+    "updated_at": "2027-01-01T11:30:00Z",
+    "trust": 0.90
+  },
+  {
+    "id": "H12",
+    "name": "Demo Hospital 12",
+    "lat": 13.0147452,
+    "lng": 79.2173929,
+    "capabilities": ["general", "trauma"],
+    "resources": {
+      "general_bed": 10,
+      "icu_bed": 2,
+      "ventilator": 1
+    },
+    "updated_at": "2027-01-01T11:30:00Z",
+    "trust": 0.84
+  }
+]
