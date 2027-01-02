@@ -4,14 +4,14 @@
 
 File: `notes.csv`
 
-Total records: 300
+Total records: 274
 
 | Capability | Records | Data source |
 |---|---:|---|
-| burns | 125 | Real NEISS records |
+| burns | 99 | Real NEISS records |
 | trauma | 125 | Real NEISS records |
 | neonatal | 50 | Synthetic examples |
-| Total | 300 | Mixed dataset |
+| Total | 274 | Mixed dataset |
 
 CSV columns:
 - `text`: Injury or incident description.
@@ -42,11 +42,11 @@ The `Narr1` field was used as the incident description. `Diag` and `Diag2` were 
 
 ## 3. Burn records
 
-A total of 125 burn records were sampled.
+A total of 125 burn records were initially sampled. After cleaning, 99 records remained.
 
 NEISS diagnosis codes:
 
-| Code | Category | Sample count |
+| Code | Category | Initial sample count |
 |---|---|---:|
 | 46 | Burns, electrical | 21 |
 | 47 | Burns, not specified | 21 |
@@ -105,12 +105,17 @@ Fifty fictional newborn-related notes were created because suitable real newborn
 
 - Capability: `neonatal`
 - Number of examples: 50
-- Illustrative severity 2 labels: 25
-- Illustrative severity 3 labels: 25
+- Illustrative severity 1 labels: 15
+- Illustrative severity 2 labels: 15
+- Illustrative severity 3 labels: 20
 
 These examples are synthetic and must not be represented as actual patient records or medically validated assessments.
 
 Sampling seed: Not applicable.
+
+## Cleaning
+
+We removed the diagnosis (everything after "DX") from each note, because a dispatcher would not have it. We also removed 26 burn records that were frostbite, cold injuries or other problems, or that were unclear without the diagnosis. The sample counts above are from before this step.
 
 ## 7. Data limitations and responsible use
 
