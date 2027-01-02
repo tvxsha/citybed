@@ -106,8 +106,8 @@ Tick these in the group chat, not here, so we don't all edit the same lines. Tvi
 
 ### Now
 - [x] **YA-1** · City data: take 12 real hospital locations around Vellore from [OpenStreetMap](https://overpass-turbo.eu/s/1ZBX) and give them made-up names, beds and capabilities. Add 10 made-up ambulances · `data/seed/hospitals.json`, `data/seed/ambulances.json`, `data/seed/README.md` · 4h
-- [ ] **YA-2** · Get about 250 real injury descriptions from [NEISS](https://www.cpsc.gov/Research--Statistics/NEISS-Injury-Data), at least half of them burns, and label their type and severity. Write about 50 newborn notes, since real ones are hard to find. Don't use the TV-3 test files · `ml/notes/data/notes.csv`, `ml/notes/data/notes_source.md` · 5h
-- [ ] **YA-3** · Travel time from distance and average speed · `backend/app/services/eta.py`, `tests/test_eta.py` · 3h
+- [x] **YA-2** · Get about 250 real injury descriptions from [NEISS](https://www.cpsc.gov/Research--Statistics/NEISS-Injury-Data), at least half of them burns, and label their type and severity. Write about 50 newborn notes, since real ones are hard to find. Don't use the TV-3 test files · `ml/notes/data/notes.csv`, `ml/notes/data/notes_source.md` · 5h
+- [x] **YA-3** · Travel time from distance and average speed · `backend/app/services/eta.py`, `tests/test_eta.py` · 3h
 - [ ] **YA-4** · Trust score: a simple formula that drops when data is old or patients get rejected · `backend/app/services/trust.py`, `tests/test_trust.py` · 5h
 
 ### Next
