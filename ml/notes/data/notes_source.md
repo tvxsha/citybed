@@ -105,9 +105,9 @@ Fifty fictional newborn-related notes were created because suitable real newborn
 
 - Capability: `neonatal`
 - Number of examples: 50
-- Illustrative severity 1 labels: 15
+- Illustrative severity 1 labels: 20
 - Illustrative severity 2 labels: 15
-- Illustrative severity 3 labels: 20
+- Illustrative severity 3 labels: 15
 
 These examples are synthetic and must not be represented as actual patient records or medically validated assessments.
 

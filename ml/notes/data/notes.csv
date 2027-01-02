@@ -223,21 +223,21 @@ text,capability,severity
 10 YOM PLAYING BASKETBALL COLLIDED W/ANOTHER PLAYER INJURING R KNEE,trauma,3
 3YOM MOVING A VACUUM AND CAUGHT THUMB ON AN ATTACHMENT,trauma,3
 "65YOM LEFT SHOULDER PAIN, STATES ONSET 5 MONTHS AGO, PATIENT FELL WHILE CARRYING A BOX, LANDED ON LEFT ACROMION, PAIN SINCE THAT TIME",trauma,3
-Parent says the newborn has been sleeping more than usual today.,neonatal,1
-"Baby seems unsettled during the evening, according to the parent.",neonatal,1
-Parent reports that the newborn is feeding more slowly than usual.,neonatal,1
-Ambulance crew reports that the baby is awake but unusually quiet.,neonatal,1
-Parent noticed that the newborn has been fussier since the morning.,neonatal,1
-"Baby has been waking more frequently than usual, parent reports.",neonatal,1
-Parent says the newborn has had a change in its usual sleep pattern.,neonatal,1
-"Newborn appears less active than earlier, according to the caregiver.",neonatal,1
-Parent reports that the baby has not followed its usual feeding routine.,neonatal,1
-"Baby has been crying more often today, according to the parent.",neonatal,1
-Caregiver says the newborn seems uncomfortable after feeding.,neonatal,1
-Parent noticed the baby is taking longer breaks during feeding.,neonatal,1
-Newborn is awake and responsive but seems quieter than usual.,neonatal,1
-Parent reports a recent change in the newborn's usual behaviour.,neonatal,1
-"Baby has been difficult to settle today, according to the caregiver.",neonatal,1
+Parent says the newborn has been sleeping more than usual today.,neonatal,3
+"Baby seems unsettled during the evening, according to the parent.",neonatal,3
+Parent reports that the newborn is feeding more slowly than usual.,neonatal,3
+Ambulance crew reports that the baby is awake but unusually quiet.,neonatal,3
+Parent noticed that the newborn has been fussier since the morning.,neonatal,3
+"Baby has been waking more frequently than usual, parent reports.",neonatal,3
+Parent says the newborn has had a change in its usual sleep pattern.,neonatal,3
+"Newborn appears less active than earlier, according to the caregiver.",neonatal,3
+Parent reports that the baby has not followed its usual feeding routine.,neonatal,3
+"Baby has been crying more often today, according to the parent.",neonatal,3
+Caregiver says the newborn seems uncomfortable after feeding.,neonatal,3
+Parent noticed the baby is taking longer breaks during feeding.,neonatal,3
+Newborn is awake and responsive but seems quieter than usual.,neonatal,3
+Parent reports a recent change in the newborn's usual behaviour.,neonatal,3
+"Baby has been difficult to settle today, according to the caregiver.",neonatal,3
 Parent reports that the newborn has repeatedly refused feeds.,neonatal,2
 Baby feels unusually warm and the parent is concerned.,neonatal,2
 Ambulance crew reports that the newborn is unusually drowsy.,neonatal,2
@@ -253,23 +253,23 @@ Parent reports that the newborn has had several loose stools.,neonatal,2
 "Baby has a noticeable change in skin colour, according to the parent.",neonatal,2
 Parent says the newborn has not been responding as normally as before.,neonatal,2
 Caregiver reports that the baby has had very little interest in feeding.,neonatal,2
-Ambulance crew reports that the newborn is not responding normally.,neonatal,3
-Parent reports a sudden and serious breathing concern in the newborn.,neonatal,3
-Newborn is difficult to wake and the caregiver is very concerned.,neonatal,3
-Ambulance crew reports that the baby has a major change in responsiveness.,neonatal,3
-Parent says the newborn suddenly became unusually still and unresponsive.,neonatal,3
-Crew reports repeated seizure-like movements in the newborn.,neonatal,3
-"Newborn has a sudden severe breathing difficulty, according to the crew.",neonatal,3
-Parent reports that the baby is not waking for feeds or responding normally.,neonatal,3
-Ambulance crew reports that the newborn appears extremely weak.,neonatal,3
-Caregiver reports a sudden major change in the baby's condition.,neonatal,3
-"Newborn has an ongoing serious breathing concern, crew reports.",neonatal,3
-Parent says the baby suddenly stopped responding as usual.,neonatal,3
-Crew reports that the newborn is unusually unresponsive.,neonatal,3
-Parent reports a sudden episode of severe unusual movements.,neonatal,3
-"Newborn is not responding to the caregiver as expected, crew reports.",neonatal,3
-Ambulance crew reports a sudden serious deterioration in the newborn's condition.,neonatal,3
-Parent reports that the baby has become extremely difficult to wake.,neonatal,3
-Crew reports that the newborn has a serious and persistent breathing concern.,neonatal,3
-Caregiver says the newborn suddenly became much less responsive.,neonatal,3
-Ambulance crew reports an urgent concern about the newborn's responsiveness.,neonatal,3
+Ambulance crew reports that the newborn is not responding normally.,neonatal,1
+Parent reports a sudden and serious breathing concern in the newborn.,neonatal,1
+Newborn is difficult to wake and the caregiver is very concerned.,neonatal,1
+Ambulance crew reports that the baby has a major change in responsiveness.,neonatal,1
+Parent says the newborn suddenly became unusually still and unresponsive.,neonatal,1
+Crew reports repeated seizure-like movements in the newborn.,neonatal,1
+"Newborn has a sudden severe breathing difficulty, according to the crew.",neonatal,1
+Parent reports that the baby is not waking for feeds or responding normally.,neonatal,1
+Ambulance crew reports that the newborn appears extremely weak.,neonatal,1
+Caregiver reports a sudden major change in the baby's condition.,neonatal,1
+"Newborn has an ongoing serious breathing concern, crew reports.",neonatal,1
+Parent says the baby suddenly stopped responding as usual.,neonatal,1
+Crew reports that the newborn is unusually unresponsive.,neonatal,1
+Parent reports a sudden episode of severe unusual movements.,neonatal,1
+"Newborn is not responding to the caregiver as expected, crew reports.",neonatal,1
+Ambulance crew reports a sudden serious deterioration in the newborn's condition.,neonatal,1
+Parent reports that the baby has become extremely difficult to wake.,neonatal,1
+Crew reports that the newborn has a serious and persistent breathing concern.,neonatal,1
+Caregiver says the newborn suddenly became much less responsive.,neonatal,1
+Ambulance crew reports an urgent concern about the newborn's responsiveness.,neonatal,1
