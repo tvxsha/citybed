@@ -66,12 +66,27 @@ def test_too_few_ambulances_means_waiting():
     assert cases["ambulance_wait_min"].max() > 0
 
 
-def test_picking_an_unsuitable_hospital_is_an_error():
-    def not_capable(emergency, hospitals, now):
-        for h in hospitals:
-            if emergency["capability"] not in h["capabilities"]:
-                return h["id"]
-        return hospitals[0]["id"]
+def test_an_incapable_hospital_means_a_transfer():
+    def wrong_first(emergency, hospitals, now):
+        if not emergency["transfers"]:
+            for h in hospitals:
+                if emergency["capability"] not in h["capabilities"]:
+                    return h["id"]
+        return nearest(emergency, hospitals, now)
 
+    cases = simulate(wrong_first, SHORT).cases
+    assert (cases[cases["capability"] != "general"]["transfers"] > 0).all()
+
+
+def test_picking_an_unknown_hospital_is_an_error():
     with pytest.raises(ValueError):
-        simulate(not_capable, SHORT)
+        simulate(lambda emergency, hospitals, now: "H99", SHORT)
+
+
+def test_asking_the_er_first_avoids_transfers():
+    busy = Config(hours=48, emergencies_per_hour=20)
+    without = simulate(nearest, busy).cases
+    checked = simulate(nearest, busy, er_check=True).cases
+    assert without["er_rejections"].sum() == 0
+    assert checked["er_rejections"].sum() > 0
+    assert checked["transfers"].sum() < without["transfers"].sum()

@@ -86,7 +86,7 @@ Tick these in the group chat, not here, so we don't all edit the same lines. Tvi
 
 ### Next
 - [x] **VE-4** · Emergency API that only allows the status changes in the contract · `backend/app/routers/emergencies.py`, `backend/app/services/case_state.py`, `tests/test_emergencies.py` · *(needs TV-1)* · 6h
-- [ ] **VE-5** · Run 3 policies on the same emergencies and save the results: CityBed, nearest hospital, nearest capable hospital showing a free bed · `sim/policies.py`, `sim/run.py` · *(needs VE-1, VE-3)* · 5h
+- [x] **VE-5** · Run 3 policies on the same emergencies and save the results: CityBed, nearest hospital, nearest capable hospital showing a free bed · `sim/policies.py`, `sim/run.py` · *(needs VE-1, VE-3)* · 5h
 - [ ] **VE-6** · Dispatch API: recommend, confirm, override, hold bed, alert ER, reroute on rejection · `backend/app/routers/dispatch.py`, `backend/app/services/reroute.py`, `tests/test_dispatch.py` · *(needs TV-1, VE-1, VE-2, VE-4, YA-3)* · 7h
 - [ ] **VE-12** · Supabase setup: use PostgreSQL when `DATABASE_URL` is set in `.env`, otherwise SQLite. Run the SQLite-only foreign key setting only on SQLite. Test the bed holds on Supabase, and write setup steps for the team · `backend/app/db.py`, `requirements.txt`, `.env.example`, `docs/supabase.md`, `tests/test_db.py` · *(needs TV-1, VE-2)* · 3h
 
@@ -105,6 +105,7 @@ Tick these in the group chat, not here, so we don't all edit the same lines. Tvi
 ## Yaswitha · City data, hospital and ER
 
 ### Now
+- [x] **YA-2** · Get about 250 real injury descriptions from [NEISS](https://www.cpsc.gov/Research--Statistics/NEISS-Injury-Data), at least half of them burns, and label their type and severity. Write about 50 newborn notes, since real ones are hard to find. Don't use the TV-3 test files · `ml/notes/data/notes.csv`, `ml/notes/data/notes_source.md` · 5h
 - [x] **YA-1** · City data: take 12 real hospital locations around Vellore from [OpenStreetMap](https://overpass-turbo.eu/s/1ZBX) and give them made-up names, beds and capabilities. Add 10 made-up ambulances · `data/seed/hospitals.json`, `data/seed/ambulances.json`, `data/seed/README.md` · 4h
 - [x] **YA-2** · Get about 250 real injury descriptions from [NEISS](https://www.cpsc.gov/Research--Statistics/NEISS-Injury-Data), at least half of them burns, and label their type and severity. Write about 50 newborn notes, since real ones are hard to find. Don't use the TV-3 test files · `ml/notes/data/notes.csv`, `ml/notes/data/notes_source.md` · 5h
 - [x] **YA-3** · Travel time from distance and average speed · `backend/app/services/eta.py`, `tests/test_eta.py` · 3h
